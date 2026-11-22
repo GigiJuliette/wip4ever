@@ -7,6 +7,8 @@ import nanotchoin from "./nanotchoin.png";
 import parfum from "./parfum.png";
 import lunette1 from "./lunette1.png";
 import lunette2 from "./lunette2.png";
+import trench from "./trench.png";
+import skullpanda from "./skullpanda.png";
 
 export const wishlist = [
   {
@@ -71,5 +73,19 @@ export const wishlist = [
     src: lunette2,
     com: "Il y a souvant une promo 1 acheter 1 offert : a prendre enssemble",
     link: "https://mellerbrand.com/fr/products/conmat-dark-havana-olive?variant=48221819699536",
+  },
+  {
+    tite: "The kooples Trench fluide",
+    price: "495,00",
+    src: trench,
+    com: "",
+    link: "https://www.thekooples.com/fr/fr/p/trench-fluide-en-laine-melangee-marine-4528.html",
+  },
+  {
+    link: "https://www.popmart.com/fr/products/skullpanda-the-sound-series-figures/bbb92acb-ba68-4fbd-a58f-09b7c7b0c981",
+    src: skullpanda,
+    title: "Mistery Box Skullpanda",
+    price: "15,00",
+    com: "",
   },
 ];
