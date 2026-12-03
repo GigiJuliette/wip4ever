@@ -1,12 +1,10 @@
 import tabibg from "./tabibg.png";
-import coffee2 from "./coffee2.png";
 import mibas from "./mibas.png";
 import collants from "./collants.png";
 import collant2 from "./collant2.png";
 import nanotchoin from "./nanotchoin.png";
 import parfum from "./parfum.png";
 import lunette1 from "./lunette1.png";
-import lunette2 from "./lunette2.png";
 import trench from "./trench.png";
 import skullpanda from "./skullpanda.png";
 
@@ -17,13 +15,6 @@ export const wishlist = [
     src: tabibg,
     link: "https://www.woodchucksato.com/fr/products/woodchucksato-black-cow-leather-tabi-knee-boots-with-8-cm-heel",
     com: "Temps de livraison assez long, prendre du 37",
-  },
-  {
-    title: "DeLonghi Dedica Style Metal",
-    price: "169,99",
-    src: coffee2,
-    com: "",
-    link: "https://www.delonghi.com/fr-fr/p/machines-a-expresso-manuelles-dedica-machine-expresso-manuelle-dedica-style-ec685.m/EC685.M+EX%3A4.html?pid=0132106266",
   },
   {
     title: "Mi-bas Noir",
@@ -66,13 +57,6 @@ export const wishlist = [
     src: lunette1,
     com: "Il y a souvant une promo 1 acheter 1 offert : a prendre enssemble",
     link: "https://mellerbrand.com/fr/products/lira-black-brown",
-  },
-  {
-    title: "CONMAT Dark Havana Olive",
-    price: "79,00",
-    src: lunette2,
-    com: "Il y a souvant une promo 1 acheter 1 offert : a prendre enssemble",
-    link: "https://mellerbrand.com/fr/products/conmat-dark-havana-olive?variant=48221819699536",
   },
   {
     title: "The kooples Trench fluide",
