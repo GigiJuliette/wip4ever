@@ -6,7 +6,7 @@ import nanotchoin from "./nanotchoin.png";
 import parfum from "./parfum.png";
 import lunette1 from "./lunette1.png";
 import trench from "./trench.png";
-import skullpanda from "./skullpanda.png";
+import riot from "./riot.png";
 
 export const wishlist = [
   {
@@ -66,10 +66,10 @@ export const wishlist = [
     link: "https://www.thekooples.com/fr/fr/p/trench-fluide-en-laine-melangee-marine-4528.html",
   },
   {
-    link: "https://www.popmart.com/fr/products/skullpanda-the-sound-series-figures/bbb92acb-ba68-4fbd-a58f-09b7c7b0c981",
-    src: skullpanda,
-    title: "Mistery Box Skullpanda",
+    link: "https://www.popmart.com/fr/products/-lil-peach-riot-sleepover-series-figures/c7a2fc0b-740d-40d9-ae45-989c524a908a",
+    src: riot,
+    title: "Mistery Box Lil Peach Riot Sleepover",
     price: "15,00",
-    com: "",
+    com: "Y'a une boutique a Toulouse !",
   },
 ];
